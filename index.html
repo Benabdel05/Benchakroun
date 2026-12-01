@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>benchekroun — Cabinet Dentaire | Réservation &amp; Suivi en ligne</title>
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Noto+Sans+Tifinagh&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <div class="brand" id="brandHomeBtn" title="benchekroun">
+                <img src="assets/logo.png" alt="Logo Benchekroune Cabinet Dentaire" class="brand-logo-img" />
+                <div class="brand-text">
+                    <strong>benchekroun</strong>
+                    <span id="brandSubtitle">Cabinet Dentaire &bull; Dentiste</span>
+                </div>
+            </div>
+
+            <nav class="nav-links" id="mainNav"></nav>
+
+            <div class="nav-right">
+                <div class="lang-switcher" id="langSwitcher" aria-label="Langue"></div>
+                <div class="nav-actions" id="navActions"></div>
+            </div>
+        </div>
+    </header>
+
+    <main id="appRoot"></main>
+
+    <footer class="footer">
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <img src="assets/logo.png" alt="Benchekroune" style="width:32px; height:32px; border-radius:8px; object-fit:cover;" />
+                <span id="footerBrandText"><strong>benchekroun</strong> — Plateforme de réservation et suivi dentaire &bull; Cabinet Benchekroun</span>
+            </div>
+            <div id="serverStatusBadge" style="font-size:0.82rem;"></div>
+        </div>
+    </footer>
+
+    <!-- Modal Authentification / Inscription -->
+    <div class="modal-backdrop" id="authModal">
+        <div class="modal-box" id="authModalBody"></div>
+    </div>
+
+    <!-- Modal générique (Utilisateurs, Confirmation opération, Portefeuille client, Reçu) -->
+    <div class="modal-backdrop" id="genericModal">
+        <div class="modal-box" id="genericModalBody"></div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
